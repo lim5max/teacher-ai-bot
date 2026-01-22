@@ -16,7 +16,7 @@ CHANNEL_ID = os.getenv("CHANNEL_ID", "@checklytool")
 CHANNEL_URL = os.getenv("CHANNEL_URL", "https://t.me/checklytool")
 
 # Limits
-BASE_DAILY_LIMIT = 15  # Базовый лимит запросов в день (для теста)
+BASE_DAILY_LIMIT = 2  # Базовый лимит запросов в день
 
 # Database
 DATABASE_URL = "sqlite+aiosqlite:///bot.db"
